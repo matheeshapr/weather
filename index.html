@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Weather App</title>
+
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Weather Dashboard</h1>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <input type="text" class="search-input" placeholder="Search for a city...">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Current Weather Section -->
+        <div class="current-weather">
+            <div class="current-header">
+                <div class="location-info">
+                    <h2 id="city_name">Colombo</h2>
+                    <h2 id="country_name">Sri Lanka</h2>
+                    <div id="date">September/01/2025</div>
+                </div>
+                <div class="last-updated">
+                    Last updated: 2:25 PM
+                </div>
+            </div>
+
+            <div class="weather-main">
+                <div id="weather-icon"></div>
+                <div class="temperature-info">
+                    <div class="current-temp">28°C</div>
+                    <div class="condition">Sunny</div>
+                    <div class="feels-like">Feels like 31°C (87°F)</div>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-card">
+                    <h4>Wind Speed</h4>
+                    <div class="value">15 KPH<small>9 MPH</small></div>
+                </div>
+                <div class="detail-card">
+                    <h4>Wind Direction</h4>
+                    <div class="value">NW</div>
+                </div>
+                <div class="detail-card">
+                    <h4>Humidity</h4>
+                    <div class="value">68%</div>
+                </div>
+                <div class="detail-card">
+                    <h4>Cloud Cover</h4>
+                    <div class="value">25%</div>
+                </div>
+                <div class="detail-card">
+                    <h4>UV Index</h4>
+                    <div class="value">7<small>High</small></div>
+                </div>
+                <div class="detail-card">
+                    <h4>Pressure</h4>
+                    <div class="value">1013 hPa</div>
+                </div>
+                <div class="detail-card">
+                    <h4>Visibility</h4>
+                    <div class="value">10 km</div>
+                </div>
+                <div class="detail-card">
+                    <h4>Dew Point</h4>
+                    <div class="value">21°C</div>
+                </div>
+                <div class="detail-card">
+                    <h4>Heat Index</h4>
+                    <div class="value">33°C</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hourly Forecast Section -->
+        <div class="forecast-section">
+            <h3 class="section-title">Hourly Forecast</h3>
+            <div class="hourly-forecast">
+                <div class="hourly-cards">
+                    <div class="hourly-card">
+                        <div class="hour-time">3 PM</div>
+                        <div class="hour-icon">☀️</div>
+                        <div class="hour-condition">Sunny</div>
+                        <div class="hour-temp">29°C</div>
+                    </div>
+                    <div class="hourly-card">
+                        <div class="hour-time">4 PM</div>
+                        <div class="hour-icon">⛅</div>
+                        <div class="hour-condition">Partly Cloudy</div>
+                        <div class="hour-temp">27°C</div>
+                    </div>
+                    <div class="hourly-card">
+                        <div class="hour-time">5 PM</div>
+                        <div class="hour-icon">☁️</div>
+                        <div class="hour-condition">Cloudy</div>
+                        <div class="hour-temp">26°C</div>
+                    </div>
+                    <div class="hourly-card">
+                        <div class="hour-time">6 PM</div>
+                        <div class="hour-icon">🌦️</div>
+                        <div class="hour-condition">Light Rain</div>
+                        <div class="hour-temp">24°C</div>
+                    </div>
+                    <div class="hourly-card">
+                        <div class="hour-time">7 PM</div>
+                        <div class="hour-icon">🌧️</div>
+                        <div class="hour-condition">Rain</div>
+                        <div class="hour-temp">23°C</div>
+                    </div>
+                    <div class="hourly-card">
+                        <div class="hour-time">8 PM</div>
+                        <div class="hour-icon">⛅</div>
+                        <div class="hour-condition">Partly Cloudy</div>
+                        <div class="hour-temp">22°C</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daily Forecast Section -->
+        <div class="forecast-section">
+            <h3 class="section-title">5-Day Forecast</h3>
+            <div class="daily-forecast">
+                <div class="daily-cards">
+                    <div class="daily-card">
+                        <div class="day-info">
+                            <div class="day-name">Today</div>
+                            <div class="day-condition">Partly Sunny</div>
+                        </div>
+                        <div class="day-icon">⛅</div>
+                        <div class="day-temps">
+                            <div class="max-temp">29°</div>
+                            <div class="min-temp">22°</div>
+                        </div>
+                    </div>
+                    <div class="daily-card">
+                        <div class="day-info">
+                            <div class="day-name">Thursday</div>
+                            <div class="day-condition">Thunderstorms</div>
+                        </div>
+                        <div class="day-icon">⛈️</div>
+                        <div class="day-temps">
+                            <div class="max-temp">26°</div>
+                            <div class="min-temp">20°</div>
+                        </div>
+                    </div>
+                    <div class="daily-card">
+                        <div class="day-info">
+                            <div class="day-name">Friday</div>
+                            <div class="day-condition">Sunny</div>
+                        </div>
+                        <div class="day-icon">☀️</div>
+                        <div class="day-temps">
+                            <div class="max-temp">31°</div>
+                            <div class="min-temp">23°</div>
+                        </div>
+                    </div>
+                    <div class="daily-card">
+                        <div class="day-info">
+                            <div class="day-name">Saturday</div>
+                            <div class="day-condition">Partly Cloudy</div>
+                        </div>
+                        <div class="day-icon">⛅</div>
+                        <div class="day-temps">
+                            <div class="max-temp">28°</div>
+                            <div class="min-temp">21°</div>
+                        </div>
+                    </div>
+                    <div class="daily-card">
+                        <div class="day-info">
+                            <div class="day-name">Sunday</div>
+                            <div class="day-condition">Cloudy</div>
+                        </div>
+                        <div class="day-icon">☁️</div>
+                        <div class="day-temps">
+                            <div class="max-temp">27°</div>
+                            <div class="min-temp">19°</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="assets/js/app.js"></script>
+
+</html>
