@@ -5,18 +5,18 @@
     box-sizing: border-box;
 }
 
-/* --- Theme 3: Soft Gradient & Minimalist Color Palette --- */
+/* --- Theme 4: Sunset Orange & Ocean Blue Color Palette --- */
 :root {
-    --bg-light-gradient-start: #ECE9F6; /* Very light lilac */
-    --bg-light-gradient-end: #F8F5FA;   /* Off-white */
+    --bg-light-gradient-start: #FFECD2; /* Warm Peach */
+    --bg-light-gradient-end: #B5EAD7;   /* Soft Teal/Blue */
     --card-bg: #FFFFFF;                 /* Pure white for cards */
-    --text-dark: #333333;               /* Dark grey for primary text */
-    --text-medium: #666666;             /* Medium grey for secondary text */
-    --text-light: #999999;              /* Light grey for subtle text */
-    --accent-blue: #6A82FB;             /* Soft blue for accents */
-    --accent-purple: #FC5C7D;           /* Soft pink/purple for accents */
-    --shadow-light: rgba(0, 0, 0, 0.08); /* Light shadow */
-    --border-light: #EEEEEE;            /* Light border color */
+    --text-dark: #2C3E50;               /* Dark Navy Blue */
+    --text-medium: #8D99AE;             /* Muted Slate Blue */
+    --text-light: #BCCCDC;              /* Light Blue-Grey */
+    --accent-orange: #FF6F61;           /* Vibrant Coral/Orange */
+    --accent-blue: #4A90E2;             /* Calm Ocean Blue */
+    --shadow-light: rgba(44, 62, 80, 0.1); /* Soft, darker shadow */
+    --border-light: #EAEAEA;            /* Light grey border color */
 }
 
 body {
@@ -35,7 +35,7 @@ body {
 
 a {
     text-decoration: none;
-    color: var(--accent-blue);
+    color: var(--accent-orange);
 }
 
 /* --- Main App Container --- */
@@ -83,7 +83,7 @@ a {
 }
 
 .search-btn {
-    background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+    background: linear-gradient(45deg, var(--accent-orange), var(--accent-blue));
     border: none;
     border-radius: 50%;
     width: 45px;
@@ -99,7 +99,7 @@ a {
 
 .search-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(106, 130, 251, 0.4);
+    box-shadow: 0 5px 15px rgba(255, 111, 97, 0.4);
 }
 
 /* --- Main Weather Card (Center) --- */
@@ -111,7 +111,7 @@ a {
     align-items: center;
     padding: 3rem;
     text-align: center;
-    background: linear-gradient(180deg, var(--bg-light-gradient-end) 0%, #FFFFFF 100%); /* Subtle gradient */
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFD 100%); /* Subtle gradient */
 }
 
 .city-name {
@@ -143,7 +143,7 @@ a {
     font-size: 6rem;
     font-weight: 700;
     line-height: 1;
-    color: var(--accent-blue);
+    color: var(--accent-orange);
 }
 
 .weather-condition {
@@ -177,7 +177,7 @@ a {
 
 .sun-item i {
     font-size: 1.8rem;
-    color: var(--accent-purple);
+    color: var(--accent-orange); /* Use orange for sun icons */
     margin-bottom: 0.5rem;
 }
 
@@ -221,7 +221,7 @@ a {
     bottom: -8px;
     width: 40px;
     height: 3px;
-    background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple));
+    background: linear-gradient(90deg, var(--accent-orange), var(--accent-blue));
     border-radius: 5px;
 }
 
@@ -256,7 +256,7 @@ a {
     padding-bottom: 1rem; /* Space for scrollbar */
     -webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
     scrollbar-width: thin; /* Firefox */
-    scrollbar-color: var(--accent-blue) var(--border-light); /* Firefox */
+    scrollbar-color: var(--accent-orange) var(--border-light); /* Firefox */
 }
 /* Custom scrollbar for Webkit browsers */
 .hourly-cards-minimal::-webkit-scrollbar {
@@ -267,7 +267,7 @@ a {
     border-radius: 3px;
 }
 .hourly-cards-minimal::-webkit-scrollbar-thumb {
-    background: var(--accent-blue);
+    background: var(--accent-orange);
     border-radius: 3px;
 }
 
