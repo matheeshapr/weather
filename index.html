@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clima - Modern Weather App</title>
+    <title>Clima - Minimalist Weather App</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
@@ -16,152 +16,124 @@
 </head>
 
 <body>
-    <div class="weather-app">
-        <main class="main-content">
-            <header class="main-header">
-                <a href="#" class="logo">Clima</a>
-                <div class="search-container">
-                    <input type="text" placeholder="Search for a city...">
-                    <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
-                </div>
-            </header>
+    <div class="weather-app-minimalist">
+        <div class="search-bar-container">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search for a city...">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
 
-            <div class="current-weather-display">
-                <h1 class="city-name">Colombo</h1>
-                <p class="date-time">07:04 PM - Sunday, 12 Oct 2025</p>
-                <div class="temperature-container">
-                    <div class="weather-icon">
-                        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Weather Icon">
-                    </div>
-                    <div class="temperature">28°</div>
-                    <div class="temperature-details">
-                        <p class="weather-condition">Partly Cloudy</p>
-                        <p class="feels-like">Feels Like 31°</p>
-                    </div>
+        <main class="main-weather-card">
+            <h1 class="city-name">Colombo</h1>
+            <p class="date-time">Sunday, 12 Oct 2025 - 07:04 PM</p>
+            
+            <div class="current-temp-info">
+                <div class="weather-icon">
+                    <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Weather Icon">
+                </div>
+                <div class="temperature">28°C</div>
+            </div>
+            <p class="weather-condition">Partly Cloudy</p>
+            <p class="feels-like">Feels Like 31°C</p>
+
+            <div class="sunrise-sunset-info">
+                <div class="sun-item">
+                    <i class="fa-solid fa-sunrise"></i>
+                    <span>Sunrise</span>
+                    <p class="sunrise-time">6:05 AM</p>
+                </div>
+                <div class="sun-item">
+                    <i class="fa-solid fa-sunset"></i>
+                    <span>Sunset</span>
+                    <p class="sunset-time">6:15 PM</p>
                 </div>
             </div>
-
-            <footer class="main-footer">
-                <div class="sunrise-sunset">
-                    <div class="sun-card">
-                        <i class="fa-regular fa-sunrise"></i>
-                        <div>
-                            <h4>Sunrise</h4>
-                            <p>6:05 AM</p>
-                        </div>
-                    </div>
-                    <div class="sun-card">
-                        <i class="fa-regular fa-sunset"></i>
-                        <div>
-                            <h4>Sunset</h4>
-                            <p>6:15 PM</p>
-                        </div>
-                    </div>
-                </div>
-            </footer>
         </main>
 
-        <aside class="details-panel glass-panel">
-            <section class="weather-details">
-                <h3 class="section-title">Weather Details</h3>
-                <div class="details-grid">
-                    <div class="detail-card">
-                        <i class="fa-solid fa-wind"></i>
-                        <div>
-                            <p>Wind Speed</p>
-                            <h4>15 km/h</h4>
-                        </div>
+        <aside class="side-panel">
+            <section class="weather-details-minimal">
+                <h3 class="section-title">Details</h3>
+                <div class="details-list">
+                    <div class="detail-item">
+                        <span>Wind Speed</span>
+                        <p class="wind-speed">15 km/h</p>
                     </div>
-                    <div class="detail-card">
-                        <i class="fa-solid fa-droplet"></i>
-                        <div>
-                            <p>Humidity</p>
-                            <h4>68%</h4>
-                        </div>
+                    <div class="detail-item">
+                        <span>Humidity</span>
+                        <p class="humidity">68%</p>
                     </div>
-                    <div class="detail-card">
-                        <i class="fa-solid fa-compass"></i>
-                        <div>
-                            <p>Wind Direction</p>
-                            <h4>NW</h4>
-                        </div>
+                    <div class="detail-item">
+                        <span>Wind Direction</span>
+                        <p class="wind-direction">NW</p>
                     </div>
-                    <div class="detail-card">
-                        <i class="fa-solid fa-eye"></i>
-                        <div>
-                            <p>Visibility</p>
-                            <h4>10 km</h4>
-                        </div>
+                    <div class="detail-item">
+                        <span>Visibility</span>
+                        <p class="visibility">10 km</p>
                     </div>
-                    <div class="detail-card">
-                        <i class="fa-solid fa-sun"></i>
-                        <div>
-                            <p>UV Index</p>
-                            <h4>7 <small>(High)</small></h4>
-                        </div>
+                    <div class="detail-item">
+                        <span>UV Index</span>
+                        <p class="uv-index">7 (High)</p>
                     </div>
-                    <div class="detail-card">
-                        <i class="fa-solid fa-gauge-high"></i>
-                        <div>
-                            <p>Pressure</p>
-                            <h4>1013 hPa</h4>
-                        </div>
+                    <div class="detail-item">
+                        <span>Pressure</span>
+                        <p class="pressure">1013 hPa</p>
                     </div>
                 </div>
             </section>
 
-            <section class="hourly-forecast">
-                <h3 class="section-title">Today's Forecast</h3>
-                <div class="hourly-cards">
+            <section class="hourly-forecast-minimal">
+                <h3 class="section-title">Hourly Forecast</h3>
+                <div class="hourly-cards-minimal">
                     <div class="hourly-card">
                         <p>8 PM</p>
                         <img src="https://openweathermap.org/img/wn/03n@2x.png" alt="icon">
-                        <h4>27°</h4>
+                        <span>27°</span>
                     </div>
                     <div class="hourly-card">
                         <p>9 PM</p>
                         <img src="https://openweathermap.org/img/wn/04n@2x.png" alt="icon">
-                        <h4>26°</h4>
+                        <span>26°</span>
                     </div>
                     <div class="hourly-card">
                         <p>10 PM</p>
                         <img src="https://openweathermap.org/img/wn/10n@2x.png" alt="icon">
-                        <h4>24°</h4>
+                        <span>24°</span>
                     </div>
                     <div class="hourly-card">
                         <p>11 PM</p>
                         <img src="https://openweathermap.org/img/wn/09n@2x.png" alt="icon">
-                        <h4>23°</h4>
+                        <span>23°</span>
                     </div>
                 </div>
             </section>
 
-            <section class="daily-forecast">
+            <section class="daily-forecast-minimal">
                 <h3 class="section-title">5-Day Forecast</h3>
-                <div class="daily-cards">
+                <div class="daily-cards-minimal">
                     <div class="daily-card">
-                        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="icon">
                         <p class="day-name">Mon</p>
+                        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="icon">
                         <p class="day-temp">29°/22°</p>
                     </div>
                     <div class="daily-card">
-                        <img src="https://openweathermap.org/img/wn/11d@2x.png" alt="icon">
                         <p class="day-name">Tue</p>
+                        <img src="https://openweathermap.org/img/wn/11d@2x.png" alt="icon">
                         <p class="day-temp">26°/20°</p>
                     </div>
                     <div class="daily-card">
-                        <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="icon">
                         <p class="day-name">Wed</p>
+                        <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="icon">
                         <p class="day-temp">31°/23°</p>
                     </div>
                     <div class="daily-card">
-                        <img src="https://openweathermap.org/img/wn/02d@2x.png" alt="icon">
                         <p class="day-name">Thu</p>
+                        <img src="https://openweathermap.org/img/wn/02d@2x.png" alt="icon">
                         <p class="day-temp">28°/21°</p>
                     </div>
                     <div class="daily-card">
-                        <img src="https://openweathermap.org/img/wn/03d@2x.png" alt="icon">
                         <p class="day-name">Fri</p>
+                        <img src="https://openweathermap.org/img/wn/03d@2x.png" alt="icon">
                         <p class="day-temp">27°/19°</p>
                     </div>
                 </div>
